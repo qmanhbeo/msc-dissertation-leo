@@ -1,4 +1,4 @@
-name: Temporary PDF rebuild
+name: Temporary PDF rebuild (colon title)
 on:
   push:
     branches: [article-reformat]
